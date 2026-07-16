@@ -14,7 +14,7 @@ Create a visual dashboard summarizing top performers and target achievements.
 Automate report generation and data refresh using VBA.
 
 
-![alt text](<Screenshot 2026-07-16 153731.png>)
+![alt text](<dashboard.png>)
 
  Project Workflow
 
